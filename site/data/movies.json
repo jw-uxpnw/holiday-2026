@@ -15,15 +15,15 @@
       "posterUrl": "assets/movies/christmas-1989-poster.jpg"
     },
     {
-      "id": "1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4",
-      "title": "Camping 1991 (Part 2)",
+      "id": "1juQtvYtFDYVYeGkCd89VDs3ahGvs0leJ",
+      "title": "Camping 1991 (Part 3)",
       "year": "1991",
-      "duration": "3:26",
-      "description": "1991 summer camping by the trailer, picnic table critter boxes, and running around the sunny campground field.",
-      "streamUrl": "assets/movies/camping-1991-2.mp4",
-      "downloadUrl": "assets/movies/camping-1991-2.mp4",
-      "downloadFilename": "Camping-1991-2.mp4",
-      "posterUrl": "assets/movies/camping-1991-2-poster.jpg"
+      "duration": "2:05",
+      "description": "Peak 1991 summer camping by the trailer and river, climbing trees, and hanging out in the back of the van with the dog.",
+      "streamUrl": "assets/movies/camping-1991-3.mp4",
+      "downloadUrl": "assets/movies/camping-1991-3.mp4",
+      "downloadFilename": "Camping-1991-3.mp4",
+      "posterUrl": "assets/movies/camping-1991-3-poster.jpg"
     }
   ],
   "categories": [
@@ -44,7 +44,7 @@
       "year": "1991",
       "sizeMb": 39.7,
       "description": "1991 summer camping by the trailer, picnic table critter boxes, and running around the sunny campground field.",
-      "poster": "assets/movies/camping-1991-2-poster.jpg",
+      "poster": "",
       "driveThumb": "https://drive.google.com/thumbnail?id=1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4&sz=w640",
       "previewUrl": "https://drive.google.com/file/d/1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4/preview",
       "viewUrl": "https://drive.google.com/file/d/1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4/view",
@@ -58,8 +58,8 @@
       "category": "Camping & Packwood",
       "year": "1991",
       "sizeMb": 24.1,
-      "description": "More footage from the 1991 family camping trip.",
-      "poster": "",
+      "description": "Peak 1991 summer camping by the trailer and river, climbing trees, and hanging out in the back of the van with the dog.",
+      "poster": "assets/movies/camping-1991-3-poster.jpg",
       "driveThumb": "https://drive.google.com/thumbnail?id=1juQtvYtFDYVYeGkCd89VDs3ahGvs0leJ&sz=w640",
       "previewUrl": "https://drive.google.com/file/d/1juQtvYtFDYVYeGkCd89VDs3ahGvs0leJ/preview",
       "viewUrl": "https://drive.google.com/file/d/1juQtvYtFDYVYeGkCd89VDs3ahGvs0leJ/view",

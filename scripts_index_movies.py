@@ -14,7 +14,7 @@ with open("work/movies/all_videos.json") as f:
 os.makedirs("site/assets/movies", exist_ok=True)
 for src, dst in [
     ("work/movies/xmas89_2.jpg", "site/assets/movies/christmas-1989-poster.jpg"),
-    ("work/movies/camp91_2_1.jpg", "site/assets/movies/camping-1991-2-poster.jpg"),
+    ("work/movies/camp91_3_1.jpg", "site/assets/movies/camping-1991-3-poster.jpg"),
 ]:
     if os.path.exists(src):
         with Image.open(src) as im:
@@ -79,6 +79,8 @@ def infer_description(title, orig_name, folder, year, mb):
     low = orig_name.lower()
     if orig_name == "Christmas-1989.mp4":
         return "Christmas 1989 at home with organ music by the glowing tree, boxes of holiday lights, and living room memories on tape."
+    if orig_name == "Camping - 1991-3.mp4":
+        return "Peak 1991 summer camping by the trailer and river, climbing trees, and hanging out in the back of the van with the dog."
     if orig_name == "Camping - 1991-2.mp4":
         return "1991 summer camping by the trailer, picnic table critter boxes, and running around the sunny campground field."
     if orig_name == "Camping - 1991.mp4":
@@ -230,15 +232,15 @@ featured = [
         "posterUrl": "assets/movies/christmas-1989-poster.jpg",
     },
     {
-        "id": "1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4",
-        "title": "Camping 1991 (Part 2)",
+        "id": "1juQtvYtFDYVYeGkCd89VDs3ahGvs0leJ",
+        "title": "Camping 1991 (Part 3)",
         "year": "1991",
-        "duration": "3:26",
-        "description": "1991 summer camping by the trailer, picnic table critter boxes, and running around the sunny campground field.",
-        "streamUrl": "assets/movies/camping-1991-2.mp4",
-        "downloadUrl": "assets/movies/camping-1991-2.mp4",
-        "downloadFilename": "Camping-1991-2.mp4",
-        "posterUrl": "assets/movies/camping-1991-2-poster.jpg",
+        "duration": "2:05",
+        "description": "Peak 1991 summer camping by the trailer and river, climbing trees, and hanging out in the back of the van with the dog.",
+        "streamUrl": "assets/movies/camping-1991-3.mp4",
+        "downloadUrl": "assets/movies/camping-1991-3.mp4",
+        "downloadFilename": "Camping-1991-3.mp4",
+        "posterUrl": "assets/movies/camping-1991-3-poster.jpg",
     },
 ]
 
@@ -256,8 +258,8 @@ for v in sorted(raw, key=lambda x: (categorize(x["name"], x.get("folder", "")), 
     local_poster = ""
     if fid == "13BfhJ7OSCAnfLmpxwWHeAAZS29qFIMfc":
         local_poster = "assets/movies/christmas-1989-poster.jpg"
-    elif fid == "1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4":
-        local_poster = "assets/movies/camping-1991-2-poster.jpg"
+    elif fid == "1juQtvYtFDYVYeGkCd89VDs3ahGvs0leJ":
+        local_poster = "assets/movies/camping-1991-3-poster.jpg"
 
     catalog.append({
         "id": fid,
