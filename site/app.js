@@ -7,12 +7,14 @@
   let playTimer = null;
 
   async function init() {
-    const [contentRes, photosRes] = await Promise.all([
+    const [contentRes, photosRes, moviesRes] = await Promise.all([
       fetch("content.json"),
       fetch("data/photos.json"),
+      fetch("data/movies.json").catch(() => null),
     ]);
     const content = await contentRes.json();
     photoData = await photosRes.json();
+    const moviesData = moviesRes && moviesRes.ok ? await moviesRes.json() : null;
 
     renderHero(content, photoData);
     renderNote(content.hero, photoData);
@@ -22,8 +24,10 @@
     renderSalonWall(photoData);
     renderCandids(photoData.candids);
     renderPlaylists(content.playlists || []);
+    if (moviesData) renderMoviesSection(moviesData);
     wireGalleryToggles();
     wireModal();
+    wireVideoModal();
   }
 
   function renderHero(content, photos) {
@@ -489,6 +493,163 @@
       if (e.key === "Escape") closeModal();
       if (e.key === "ArrowRight") { stopAutoPlay(); setModalStage(activeStageIdx + 1); }
       if (e.key === "ArrowLeft") { stopAutoPlay(); setModalStage(activeStageIdx - 1); }
+    });
+  }
+
+  /* ---------------- BONUS: FAMILY HOME MOVIES VAULT ---------------- */
+  function renderMoviesSection(data) {
+    const folderBtn = $("#movies-drive-folder");
+    if (folderBtn && data.folderUrl) folderBtn.href = data.folderUrl;
+
+    // 1. Featured embedded double feature (Christmas 1989 + Camping 1991)
+    const featGrid = $("#featured-movies-grid");
+    featGrid.innerHTML = (data.featured || [])
+      .map(
+        (m) => `
+        <article class="featured-movie-card">
+          <div class="media-box">
+            <video controls playsinline preload="metadata" poster="${escapeAttr(m.posterUrl)}" src="${escapeAttr(m.streamUrl)}"></video>
+          </div>
+          <div class="featured-movie-meta">
+            <h3>${escapeHtml(m.title)}</h3>
+            <span class="movie-dur-pill">${escapeHtml(m.duration)}</span>
+          </div>
+          <p class="featured-movie-desc">${escapeHtml(m.description)}</p>
+          <div>
+            <a href="${escapeAttr(m.downloadUrl)}" download="${escapeAttr(m.downloadFilename)}" class="btn btn-secondary btn-sm">Download Video</a>
+          </div>
+        </article>
+      `
+      )
+      .join("");
+
+    // 2. Full searchable & categorized 117-video archive
+    let activeCat = "All";
+    let query = "";
+    let limit = 18;
+
+    const catsWrap = $("#movies-cats");
+    const grid = $("#movies-grid");
+    const moreBtn = $("#movies-more-btn");
+    const countEl = $("#movies-count");
+    const searchEl = $("#movies-search");
+
+    function renderCats() {
+      catsWrap.innerHTML = "";
+      (data.categories || ["All"]).forEach((cat) => {
+        const n = cat === "All" ? data.videos.length : data.videos.filter((v) => v.category === cat).length;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `cat-pill${cat === activeCat ? " active" : ""}`;
+        btn.textContent = `${cat} (${n})`;
+        btn.addEventListener("click", () => {
+          activeCat = cat;
+          limit = 18;
+          renderCats();
+          renderGrid();
+        });
+        catsWrap.appendChild(btn);
+      });
+    }
+
+    function renderGrid() {
+      const q = query.trim().toLowerCase();
+      const filtered = data.videos.filter((v) => {
+        if (activeCat !== "All" && v.category !== activeCat) return false;
+        if (q && !`${v.title} ${v.description} ${v.category} ${v.year}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      if (countEl) countEl.textContent = filtered.length;
+
+      const slice = filtered.slice(0, limit);
+      grid.innerHTML = "";
+
+      slice.forEach((v) => {
+        const card = document.createElement("article");
+        card.className = "vault-card";
+        const thumbSrc = v.poster || v.driveThumb;
+        card.innerHTML = `
+          <div class="vault-thumb" role="button" tabindex="0" aria-label="Watch ${escapeAttr(v.title)}">
+            <div class="vault-thumb-fallback">
+              <span>${escapeHtml(v.year || "VHS")}</span>
+              <small>${escapeHtml(v.category)}</small>
+            </div>
+            <img src="${escapeAttr(thumbSrc)}" alt="${escapeAttr(v.title)}" loading="lazy" onerror="this.style.display='none'" />
+            ${v.year ? `<span class="vault-year-tag">${escapeHtml(v.year)}</span>` : ""}
+            <span class="vault-play-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+          </div>
+          <div class="vault-card-body">
+            <h4>${escapeHtml(v.title)}</h4>
+            <p>${escapeHtml(v.description)}</p>
+            <div class="vault-card-actions">
+              <span class="vault-size">${v.sizeMb} MB</span>
+              <div class="vault-btn-group">
+                <button type="button" class="btn btn-secondary btn-sm btn-watch-clip">Watch</button>
+                <a class="btn btn-outline btn-sm" href="${escapeAttr(v.downloadUrl)}" target="_blank" rel="noopener" download>Download</a>
+              </div>
+            </div>
+          </div>
+        `;
+        const openFn = () => openVideoModal(v);
+        card.querySelector(".vault-thumb").addEventListener("click", openFn);
+        card.querySelector(".btn-watch-clip").addEventListener("click", openFn);
+        grid.appendChild(card);
+      });
+
+      if (filtered.length > limit) {
+        moreBtn.classList.remove("hidden");
+        moreBtn.textContent = `Show More (${filtered.length - limit} remaining)`;
+      } else {
+        moreBtn.classList.add("hidden");
+      }
+    }
+
+    moreBtn.addEventListener("click", () => {
+      limit += 24;
+      renderGrid();
+    });
+
+    searchEl.addEventListener("input", (e) => {
+      query = e.target.value;
+      limit = 24;
+      renderGrid();
+    });
+
+    renderCats();
+    renderGrid();
+  }
+
+  function openVideoModal(v) {
+    $("#video-modal-title").textContent = v.title;
+    $("#video-modal-desc").textContent = v.description;
+    $("#video-modal-download").href = v.downloadUrl;
+    $("#video-modal-open").href = v.viewUrl;
+    $("#video-modal-mount").innerHTML = `<iframe src="${escapeAttr(v.previewUrl)}" allow="autoplay; fullscreen" allowfullscreen title="${escapeAttr(v.title)}"></iframe>`;
+    $("#video-modal").classList.remove("hidden");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeVideoModal() {
+    $("#video-modal-mount").innerHTML = "";
+    $("#video-modal").classList.add("hidden");
+    document.body.style.overflow = "";
+  }
+
+  function wireVideoModal() {
+    const closeBtn = $("#video-modal-close");
+    const backdrop = $("#video-modal");
+    if (closeBtn) closeBtn.addEventListener("click", closeVideoModal);
+    if (backdrop) {
+      backdrop.addEventListener("click", (e) => {
+        if (e.target.id === "video-modal") closeVideoModal();
+      });
+    }
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && backdrop && !backdrop.classList.contains("hidden")) {
+        closeVideoModal();
+      }
     });
   }
 

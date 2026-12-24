@@ -124,6 +124,18 @@ html, body { overflow-x: clip; }
 
 .nav-links a:hover { color: var(--ochre-soft); }
 
+.nav-bonus {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nav-gift-icon {
+  color: var(--ochre-soft);
+  flex-shrink: 0;
+  transform: translateY(-0.5px);
+}
+
 .mobile-jump-bar { display: none; }
 
 /* ---------------- Typography ---------------- */
@@ -929,6 +941,279 @@ html, body { overflow-x: clip; }
 .track-links a:hover {
   background: var(--spruce);
   color: var(--paper);
+}
+
+/* ---------------- SECTION 5: BONUS — FAMILY HOME MOVIES ---------------- */
+.section-movies {
+  border-top: 1px solid var(--border);
+  background: var(--paper);
+}
+
+.movies-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.featured-movies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.75rem;
+}
+
+.featured-movie-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.1rem;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.featured-movie-card .media-box {
+  aspect-ratio: 16 / 9;
+  background: #0d1d1c;
+}
+
+.featured-movie-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.featured-movie-meta h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--spruce-deep);
+}
+
+.movie-dur-pill {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--cranberry);
+  background: var(--paper);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.featured-movie-desc {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+.vault-block {
+  margin-top: 3rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.vault-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.vault-search {
+  width: min(360px, 100%);
+  padding: 0.6rem 0.95rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--card);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+}
+
+.vault-search:focus {
+  outline: none;
+  border-color: var(--spruce);
+}
+
+.vault-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.45rem;
+}
+
+.cat-pill {
+  border: 1px solid var(--border-strong);
+  background: var(--card);
+  color: var(--ink-muted);
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cat-pill.active {
+  background: var(--spruce);
+  border-color: var(--spruce);
+  color: var(--paper);
+}
+
+.vault-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.15rem;
+}
+
+.vault-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+}
+
+.vault-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #1b4d4b, #102e2d);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.vault-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.vault-thumb-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.75rem;
+  text-align: center;
+  color: var(--paper);
+}
+
+.vault-thumb-fallback span {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--ochre-soft);
+}
+
+.vault-thumb-fallback small {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.78;
+}
+
+.vault-play-badge {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(184, 42, 36, 0.92);
+  color: #fff;
+  display: grid;
+  place-items: center;
+}
+
+.vault-year-tag {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  background: rgba(19, 56, 55, 0.88);
+  color: var(--ochre-soft);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+}
+
+.vault-card-body {
+  padding: 0.9rem 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1;
+}
+
+.vault-card-body h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: var(--spruce-deep);
+}
+
+.vault-card-body p {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+  flex: 1;
+}
+
+.vault-card-actions {
+  margin-top: 0.55rem;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.vault-size {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+.vault-btn-group {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.vault-more-wrap {
+  margin-top: 1.75rem;
+  text-align: center;
+}
+
+.video-modal-shell {
+  width: min(880px, 100%);
+}
+
+.video-modal-desc {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+@media (max-width: 960px) {
+  .featured-movies-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ---------------- FOOTER ---------------- */
