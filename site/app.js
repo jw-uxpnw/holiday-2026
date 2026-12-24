@@ -46,7 +46,10 @@
         if (!p) return;
         const fig = document.createElement("div");
         fig.className = "couple-frame";
-        fig.innerHTML = `<img src="${p.final.thumb}" alt="Painted portrait of ${p.name}" loading="eager" />`;
+        fig.innerHTML = `
+          <img src="${p.final.thumb}" alt="Painted portrait of ${p.name}" loading="eager" />
+          <span>${p.name}</span>
+        `;
         coupleWrap.appendChild(fig);
       });
     }
