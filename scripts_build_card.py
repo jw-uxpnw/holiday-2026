@@ -55,8 +55,9 @@ def main():
     amparo_uri = img_to_data_uri(os.path.join("site", amparo_p["final"]["web"]))
     jesse_uri = img_to_data_uri(os.path.join("site", jesse_p["final"]["web"]))
 
+    note_greeting = content["hero"].get("noteGreeting", "Merry Christmas!")
     note_paras = "\n".join(f"<p>{p}</p>" for p in content["hero"]["noteParagraphs"])
-    note_signoff = content["hero"].get("noteSignoff", "Love you all,")
+    note_signoff = content["hero"].get("noteSignoff", "Love you all,\nJesse and Amparo").replace("\n", "<br/>")
     note_ps = content["hero"].get("notePS", "")
     hero_kicker = content["hero"].get("kicker", "Christmas 2026")
     hero_headline = content["hero"].get("headline", "Merry Christmas\nFrom Our Home to Yours").replace("\n", "<br/>")
@@ -170,34 +171,43 @@ def main():
     /* LETTER BODY */
     .letter-section {{
       flex: 1;
-      padding: 0.30in 0.60in 0.26in;
+      padding: 0.26in 0.60in 0.24in;
       display: flex;
       flex-direction: column;
       justify-content: center;
       background: #fbf7f0;
       text-align: left;
     }}
+    .letter-greeting {{
+      margin: 0 0 9pt;
+      font-family: "Fraunces", Georgia, serif;
+      font-style: italic;
+      font-size: 14.5pt;
+      font-weight: 500;
+      color: #b82a24;
+    }}
     .letter-section p {{
-      margin: 0 0 11pt;
+      margin: 0 0 10pt;
       font-family: "Newsreader", Georgia, serif;
-      font-size: 11.7pt;
-      line-height: 1.52;
+      font-size: 11.4pt;
+      line-height: 1.48;
       color: #241d19;
     }}
     .letter-signoff {{
-      margin-top: 4pt;
+      margin-top: 3pt;
       font-family: "Fraunces", Georgia, serif;
       font-style: italic;
-      font-size: 14.8pt;
+      font-size: 14pt;
+      line-height: 1.28;
       font-weight: 500;
       color: #b82a24;
     }}
     .letter-ps {{
-      margin: 10pt 0 0 !important;
+      margin: 9pt 0 0 !important;
       font-family: "Newsreader", Georgia, serif !important;
       font-style: italic;
-      font-size: 10.6pt !important;
-      line-height: 1.46 !important;
+      font-size: 10.3pt !important;
+      line-height: 1.44 !important;
       color: #554b43 !important;
     }}
 
@@ -283,6 +293,7 @@ def main():
       </header>
 
       <section class="letter-section">
+        {f'<div class="letter-greeting">{note_greeting}</div>' if note_greeting else ''}
         {note_paras}
         <div class="letter-signoff">{note_signoff}</div>
         {f'<p class="letter-ps">{note_ps}</p>' if note_ps else ''}

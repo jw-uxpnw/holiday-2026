@@ -56,15 +56,10 @@
   }
 
   function renderNote(hero) {
-    const headerRow = $("#letter-header-row");
-    if (hero.noteTitle) {
-      $("#note-title").textContent = hero.noteTitle;
-      if (headerRow) headerRow.classList.remove("hidden");
-    } else if (headerRow) {
-      headerRow.classList.add("hidden");
-    }
-    if (hero.noteIsPlaceholder) {
-      $("#note-placeholder-badge").classList.remove("hidden");
+    const greetEl = $("#note-greeting");
+    if (greetEl) {
+      greetEl.textContent = hero.noteGreeting || "";
+      greetEl.classList.toggle("hidden", !hero.noteGreeting);
     }
     $("#note-paragraphs").innerHTML = hero.noteParagraphs
       .map((t) => `<p>${escapeHtml(t)}</p>`)

@@ -210,31 +210,23 @@ html, body { overflow-x: clip; }
   border: 1px solid rgba(216, 155, 60, 0.4);
 }
 
-/* ---------------- HERO + POLAROIDS + OVERLAPPING LETTER ---------------- */
-.hero-letter-wrap {
-  position: relative;
-  padding-bottom: clamp(3rem, 5vw, 4.25rem);
-}
-
+/* ---------------- HERO + LETTER BELOW ---------------- */
 .hero-spruce-band {
   background: radial-gradient(circle at 25% 35%, #235c59 0%, var(--spruce-deep) 64%, #0e2a29 100%);
   border-bottom: 4px solid var(--cranberry);
-  padding-top: clamp(2.5rem, 4.6vw, 3.6rem);
-  padding-bottom: clamp(4.2rem, 6.5vw, 5.5rem);
+  padding: clamp(2.5rem, 4.8vw, 3.85rem) 0;
   position: relative;
-  z-index: 1;
 }
 
 .hero-top-row {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   gap: 2rem;
-  align-items: end;
+  align-items: center;
 }
 
 .hero-copy {
   color: var(--paper);
-  padding-bottom: 0.65rem;
 }
 
 .hero-title {
@@ -257,19 +249,16 @@ html, body { overflow-x: clip; }
   color: var(--ochre-soft);
 }
 
-/* Polaroid pair of Jesse & Amparo at the top-right — letter overlaps their lower edge! */
+/* Polaroid pair of Jesse & Amparo cleanly inside the spruce header */
 .hero-couple-art {
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: flex-end;
-  gap: 0.85rem;
-  margin-bottom: -1.6rem;
-  position: relative;
-  z-index: 2;
+  gap: 1rem;
 }
 
 .couple-frame {
-  width: 158px;
+  width: 156px;
   background: #fdf9f2;
   padding: 7px 7px 26px;
   border-radius: 4px;
@@ -278,8 +267,8 @@ html, body { overflow-x: clip; }
   position: relative;
 }
 
-.couple-frame:first-child { transform: rotate(-4.5deg) translateY(6px); }
-.couple-frame:last-child { transform: rotate(3.8deg) translateY(-2px); }
+.couple-frame:first-child { transform: rotate(-4deg); }
+.couple-frame:last-child { transform: rotate(3.5deg) translateY(5px); }
 
 .couple-frame img {
   display: block;
@@ -301,22 +290,29 @@ html, body { overflow-x: clip; }
   text-align: center;
 }
 
-/* Archival Cream Letter Card overlapping UP into the spruce header & slightly over the Polaroids */
-.letter-overlap-container {
-  position: relative;
-  z-index: 3;
-  margin-top: -3.2rem;
+.section-letter {
+  padding-top: clamp(2.5rem, 4.5vw, 3.75rem);
+  padding-bottom: clamp(2.5rem, 4.5vw, 3.75rem);
 }
 
 .letter-card {
   background: var(--card);
-  border: 1px solid rgba(30, 24, 21, 0.16);
+  border: 1px solid rgba(30, 24, 21, 0.15);
   border-radius: var(--radius-md);
   padding: clamp(1.9rem, 3.6vw, 2.85rem) clamp(1.8rem, 4vw, 3.25rem);
-  box-shadow: 0 22px 48px rgba(15, 34, 33, 0.16), 0 4px 12px rgba(24, 20, 16, 0.06);
+  box-shadow: var(--shadow-soft);
   text-align: left;
-  max-width: 820px;
-  margin-left: auto;
+  max-width: 780px;
+  margin-inline: auto;
+}
+
+.letter-greeting {
+  margin: 0 0 1.1rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.45rem;
+  font-weight: 500;
+  color: var(--cranberry);
 }
 
 .letter-header-row {
@@ -1400,23 +1396,14 @@ html, body { overflow-x: clip; }
     grid-template-columns: 1fr;
   }
 
-  .hero-spruce-band {
-    padding-bottom: 3.5rem;
-  }
-
   .hero-couple-art {
     justify-content: flex-start;
-    margin-top: 0.75rem;
-    margin-bottom: -1.15rem;
+    margin-top: 0.5rem;
   }
 
   .couple-frame {
     width: 118px;
     padding: 5px 5px 20px;
-  }
-
-  .letter-overlap-container {
-    margin-top: -2.25rem;
   }
 
   .candids-strip { grid-template-columns: repeat(4, 1fr); }
@@ -1454,13 +1441,12 @@ html, body { overflow-x: clip; }
     white-space: nowrap;
   }
 
-  .hero-spruce-band { padding-top: 1.75rem; padding-bottom: 3rem; }
+  .hero-spruce-band { padding: 1.85rem 0 2.1rem; }
   .hero-title { font-size: 2.05rem; }
   .hero-subline { font-size: 1.06rem; margin-top: 0.45rem; }
-  .hero-couple-art { gap: 0.65rem; margin-bottom: -0.85rem; }
+  .hero-couple-art { gap: 0.75rem; }
   .couple-frame { width: 104px; padding: 5px 5px 18px; }
-  .letter-overlap-container { margin-top: -2rem; }
-  .letter-card { padding: 1.4rem; }
+  .letter-card { padding: 1.45rem; }
 
   .section { padding: 2.35rem 0; }
   .section-title { font-size: 1.8rem; }
