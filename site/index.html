@@ -65,42 +65,26 @@
   </header>
 
   <main id="top">
-    <!-- COMPACT HOLIDAY CARD HEADER -->
-    <section class="hero">
-      <div class="container hero-inner">
+    <!-- INTEGRATED HOLIDAY CARD HEADER + OVERLAPPING LETTER -->
+    <section class="hero-letter-wrap" id="note">
+      <div class="hero-spruce-band" aria-hidden="true"></div>
+      <div class="container hero-letter-grid">
         <div class="hero-copy">
           <p class="eyebrow eyebrow-light" id="hero-kicker">Christmas 2026</p>
           <h1 class="hero-title" id="hero-headline">Merry Christmas<br/>From Our Home to Yours</h1>
           <p class="hero-subline" id="hero-subline">With love from Jesse &amp; Amparo</p>
+          <div class="hero-couple-art" id="hero-couple-art" aria-label="Painted portraits of Jesse and Amparo"></div>
         </div>
-        <div class="hero-collage" id="hero-collage" aria-label="Painted family portraits">
-          <!-- Static framed collage (no bouncy hovers) -->
-        </div>
-      </div>
-    </section>
 
-    <!-- SECTION 1: HOLIDAY NOTE + FAMILY VIDEO AT THE TOP -->
-    <section class="section section-top-card" id="note">
-      <div class="container top-card-grid">
-        <article class="letter-card">
+        <article class="letter-card letter-card-overlap">
           <div class="letter-header-row hidden" id="letter-header-row">
             <h2 class="letter-heading" id="note-title"></h2>
             <span class="badge-draft hidden" id="note-placeholder-badge">Placeholder note</span>
           </div>
           <div class="letter-prose" id="note-paragraphs"></div>
-          <div class="letter-footer">
-            <div class="letter-signoff-col">
-              <p class="letter-signoff" id="note-signoff"></p>
-              <p class="letter-ps" id="note-ps"></p>
-            </div>
-            <div class="letter-signoff-art" id="letter-signoff-art" aria-label="Painted portraits of Jesse and Amparo"></div>
-          </div>
+          <p class="letter-signoff" id="note-signoff"></p>
+          <p class="letter-ps" id="note-ps"></p>
         </article>
-
-        <div class="family-video-col" id="family-video-block">
-          <div class="media-box" id="family-video-mount"></div>
-          <div class="media-actions" id="family-video-actions"></div>
-        </div>
       </div>
     </section>
 

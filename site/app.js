@@ -38,23 +38,21 @@
     const sub = $("#hero-subline");
     if (sub) sub.textContent = content.hero.subline || "";
 
-    const featuredIds = ["elena", "dave", "jesse", "marisa", "amparo"];
-    const collage = $("#hero-collage");
-    collage.innerHTML = "";
-    featuredIds.forEach((id) => {
-      const p = photos.portraits.find((x) => x.id === id);
-      if (!p) return;
-      const card = document.createElement("div");
-      card.className = "collage-card";
-      card.innerHTML = `
-        <img src="${p.final.thumb}" alt="Painted portrait of ${p.name}" loading="eager" />
-        <span>${p.name}</span>
-      `;
-      collage.appendChild(card);
-    });
+    const coupleWrap = $("#hero-couple-art");
+    if (coupleWrap && photos) {
+      coupleWrap.innerHTML = "";
+      ["jesse", "amparo"].forEach((id) => {
+        const p = photos.portraits.find((x) => x.id === id);
+        if (!p) return;
+        const fig = document.createElement("div");
+        fig.className = "couple-frame";
+        fig.innerHTML = `<img src="${p.final.thumb}" alt="Painted portrait of ${p.name}" loading="eager" />`;
+        coupleWrap.appendChild(fig);
+      });
+    }
   }
 
-  function renderNote(hero, photos) {
+  function renderNote(hero) {
     const headerRow = $("#letter-header-row");
     if (hero.noteTitle) {
       $("#note-title").textContent = hero.noteTitle;
@@ -73,19 +71,6 @@
     if (psEl) {
       psEl.textContent = hero.notePS || "";
       psEl.classList.toggle("hidden", !hero.notePS);
-    }
-
-    const artWrap = $("#letter-signoff-art");
-    if (artWrap && photos) {
-      artWrap.innerHTML = "";
-      ["jesse", "amparo"].forEach((id) => {
-        const p = photos.portraits.find((x) => x.id === id);
-        if (!p) return;
-        const fig = document.createElement("div");
-        fig.className = "signoff-mini-frame";
-        fig.innerHTML = `<img src="${p.final.thumb}" alt="Painted portrait of ${p.name}" loading="lazy" />`;
-        artWrap.appendChild(fig);
-      });
     }
   }
 
