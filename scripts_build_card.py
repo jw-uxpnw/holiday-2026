@@ -56,6 +56,11 @@ def main():
     jesse_uri = img_to_data_uri(os.path.join("site", jesse_p["final"]["web"]))
 
     note_paras = "\n".join(f"<p>{p}</p>" for p in content["hero"]["noteParagraphs"])
+    note_signoff = content["hero"].get("noteSignoff", "Love you all,")
+    note_ps = content["hero"].get("notePS", "")
+    hero_kicker = content["hero"].get("kicker", "Christmas 2026")
+    hero_headline = content["hero"].get("headline", "Merry Christmas\nFrom Our Home to Yours").replace("\n", "<br/>")
+    hero_subline = content["hero"].get("subline", "With love from Jesse & Amparo")
 
     html = f"""<!doctype html>
 <html lang="en">
@@ -165,7 +170,7 @@ def main():
     /* LETTER BODY */
     .letter-section {{
       flex: 1;
-      padding: 0.38in 0.62in 0.30in;
+      padding: 0.30in 0.60in 0.26in;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -173,19 +178,27 @@ def main():
       text-align: left;
     }}
     .letter-section p {{
-      margin: 0 0 12pt;
+      margin: 0 0 11pt;
       font-family: "Newsreader", Georgia, serif;
-      font-size: 12.2pt;
-      line-height: 1.56;
+      font-size: 11.7pt;
+      line-height: 1.52;
       color: #241d19;
     }}
     .letter-signoff {{
-      margin-top: 6pt;
+      margin-top: 4pt;
       font-family: "Fraunces", Georgia, serif;
       font-style: italic;
-      font-size: 15.5pt;
+      font-size: 14.8pt;
       font-weight: 500;
       color: #b82a24;
+    }}
+    .letter-ps {{
+      margin: 10pt 0 0 !important;
+      font-family: "Newsreader", Georgia, serif !important;
+      font-style: italic;
+      font-size: 10.6pt !important;
+      line-height: 1.46 !important;
+      color: #554b43 !important;
     }}
 
     /* CLEAN QR CODE FOOTER */
@@ -259,9 +272,9 @@ def main():
     <div class="frame-border">
       <header class="card-hero">
         <div class="hero-text">
-          <p class="eyebrow">Christmas 2026</p>
-          <h1>Merry Christmas<br/>From Our Home to Yours</h1>
-          <p class="hero-sub">With love from Jesse &amp; Amparo</p>
+          <p class="eyebrow">{hero_kicker}</p>
+          <h1>{hero_headline}</h1>
+          <p class="hero-sub">{hero_subline}</p>
         </div>
         <div class="hero-portraits">
           <div class="hero-mini"><img src="{jesse_uri}" alt="Jesse" /></div>
@@ -271,7 +284,8 @@ def main():
 
       <section class="letter-section">
         {note_paras}
-        <div class="letter-signoff">Love you all,</div>
+        <div class="letter-signoff">{note_signoff}</div>
+        {f'<p class="letter-ps">{note_ps}</p>' if note_ps else ''}
       </section>
 
       <footer class="qr-footer">

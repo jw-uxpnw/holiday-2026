@@ -1,22 +1,24 @@
 {
   "meta": {
-    "siteTitle": "Happy Holidays 2026 | Amparo & Jesse",
+    "siteTitle": "Merry Christmas 2026 | Jesse & Amparo",
     "year": "2026",
-    "edition": "Christmas 2026",
-    "from": "Amparo & Jesse",
+    "edition": "Merry Christmas 2026",
+    "from": "Jesse & Amparo",
     "siteUrl": "https://jw-uxpnw.github.io/holiday-2026/"
   },
   "hero": {
-    "kicker": "Christmas 2026 \u00b7 Amparo & Jesse",
-    "headline": "A Very Painted,\nWell-Fed Holiday",
-    "noteTitle": "From Amparo & Jesse",
+    "kicker": "Christmas 2026",
+    "headline": "Merry Christmas\nFrom Our Home to Yours",
+    "subline": "With love from Jesse & Amparo",
+    "noteTitle": "",
     "noteIsPlaceholder": false,
     "noteParagraphs": [
       "We just wanted to give a special personalized present this year. We are so very lucky to call you all family and celebrate yearly together.",
       "We put some things together for you all from our home to yours. These are things we eat regularly, songs we have loved this year, a curated Christmas playlist (if you still can stomach it at this point in the season), and the annual painting party Christmas photos made into a video. We also have some items we mixed in so you can make this yummy cast iron treat on your own, on us. Maybe even along with the 21 minute video of Jesse.",
       "We love you all and hope that this year brings lots of new joy and more great memories and traditions. We have had a blast watching the kids\u2019 talents, painting it up, and spending good quality time together."
     ],
-    "noteSignoff": "Love,\nAmparo & Jesse"
+    "noteSignoff": "Love you all,",
+    "notePS": "P.S. Make sure you scroll all the way to the bottom when you have a minute. We dug up a little throwback surprise we think you\u2019ll love."
   },
   "familyVideo": {
     "title": "Holiday Hello",

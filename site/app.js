@@ -32,9 +32,11 @@
 
   function renderHero(content, photos) {
     document.title = content.meta.siteTitle;
-    $("#nav-edition").textContent = `${content.meta.edition} · ${content.meta.from}`;
+    $("#nav-edition").textContent = content.meta.edition;
     $("#hero-kicker").textContent = content.hero.kicker;
     $("#hero-headline").textContent = content.hero.headline;
+    const sub = $("#hero-subline");
+    if (sub) sub.textContent = content.hero.subline || "";
 
     const featuredIds = ["elena", "dave", "jesse", "marisa", "amparo"];
     const collage = $("#hero-collage");
@@ -53,7 +55,13 @@
   }
 
   function renderNote(hero, photos) {
-    $("#note-title").textContent = hero.noteTitle;
+    const headerRow = $("#letter-header-row");
+    if (hero.noteTitle) {
+      $("#note-title").textContent = hero.noteTitle;
+      if (headerRow) headerRow.classList.remove("hidden");
+    } else if (headerRow) {
+      headerRow.classList.add("hidden");
+    }
     if (hero.noteIsPlaceholder) {
       $("#note-placeholder-badge").classList.remove("hidden");
     }
@@ -61,11 +69,16 @@
       .map((t) => `<p>${escapeHtml(t)}</p>`)
       .join("");
     $("#note-signoff").textContent = hero.noteSignoff;
+    const psEl = $("#note-ps");
+    if (psEl) {
+      psEl.textContent = hero.notePS || "";
+      psEl.classList.toggle("hidden", !hero.notePS);
+    }
 
     const artWrap = $("#letter-signoff-art");
     if (artWrap && photos) {
       artWrap.innerHTML = "";
-      ["amparo", "jesse"].forEach((id) => {
+      ["jesse", "amparo"].forEach((id) => {
         const p = photos.portraits.find((x) => x.id === id);
         if (!p) return;
         const fig = document.createElement("div");

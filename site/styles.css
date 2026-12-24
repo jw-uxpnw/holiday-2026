@@ -230,12 +230,21 @@ html, body { overflow-x: clip; }
 .hero-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 5.2vw, 4.1rem);
+  font-size: clamp(2.2rem, 4.4vw, 3.55rem);
   font-weight: 700;
-  line-height: 1.03;
-  letter-spacing: -0.025em;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
   color: #fff8ee;
   white-space: pre-line;
+}
+
+.hero-subline {
+  margin: 0.9rem 0 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 400;
+  color: var(--ochre-soft);
 }
 
 /* Calm static artwork fan (no hover animation) */
@@ -390,13 +399,27 @@ html, body { overflow-x: clip; }
   color: var(--ink);
 }
 
+.letter-signoff-col {
+  flex: 1;
+  min-width: 240px;
+}
+
 .letter-signoff {
   margin: 0;
   font-family: var(--font-display);
   font-style: italic;
-  font-size: 1.25rem;
+  font-size: 1.32rem;
   color: var(--cranberry);
   white-space: pre-line;
+}
+
+.letter-ps {
+  margin: 0.7rem 0 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
 }
 
 .family-video-col {
