@@ -1,0 +1,422 @@
+{
+  "meta": {
+    "siteTitle": "Happy Holidays 2026 \u2014 Amparo & Jesse",
+    "year": "2026",
+    "edition": "Christmas 2026",
+    "from": "Amparo & Jesse",
+    "siteUrl": "https://jw-uxpnw.github.io/holiday-2026/"
+  },
+  "hero": {
+    "kicker": "Christmas 2026 \u00b7 Amparo & Jesse",
+    "headline": "A Very Painted,\nWell-Fed Holiday",
+    "noteTitle": "From Amparo & Jesse",
+    "noteIsPlaceholder": false,
+    "noteParagraphs": [
+      "We just wanted to give a special personalized present this year. We are so very lucky to call you all family and celebrate yearly together.",
+      "We put some things together for you all from our home to yours. These are things we eat regularly, songs we have loved this year, a curated Christmas playlist (if you still can stomach it at this point in the season), and the annual painting party Christmas photos made into a video. We also have some items we mixed in so you can make this yummy cast iron treat on your own, on us \u2014 maybe even along with the 21-minute video of Jesse.",
+      "We love you all and hope that this year brings lots of new joy and more great memories and traditions. We have had a blast watching the kids\u2019 talents, painting it up, and spending good quality time together."
+    ],
+    "noteSignoff": "Love,\nAmparo & Jesse"
+  },
+  "familyVideo": {
+    "title": "Holiday Hello",
+    "caption": "Family video coming soon.",
+    "streamUrl": "",
+    "downloadUrl": "",
+    "isPlaceholder": true
+  },
+  "pizza": {
+    "name": "Jesse\u2019s Famous Cast-Iron Pizza",
+    "isPlaceholder": false,
+    "recipePdfUrl": "assets/downloads/Jesses-Famous-Cast-Iron-Pizza-Recipes.pdf",
+    "video": {
+      "streamUrl": "assets/video/jesses-cast-iron-pizza.mp4",
+      "downloadUrl": "assets/video/jesses-cast-iron-pizza.mp4",
+      "downloadFilename": "Jesses-Famous-Cast-Iron-Pizza.mp4",
+      "posterUrl": "assets/video/jesses-cast-iron-pizza-poster.jpg",
+      "portrait": true
+    },
+    "recipes": [
+      {
+        "id": "sausage-pepperoni",
+        "title": "Sausage & Pepperoni",
+        "accent": "cranberry",
+        "stats": [
+          "1 Pizza",
+          "415\u00b0F",
+          "Super Convection",
+          "12 Min"
+        ],
+        "ingredients": [
+          "8 oz prepared pizza dough",
+          "Flour, for dusting",
+          "1\u20132 tsp Graza Sizzle extra virgin olive oil",
+          "1/4 cup Rao\u2019s Homemade Marinara",
+          "1 cup shredded cheese blend",
+          "1/2 cup cooked, crumbled Italian sausage",
+          "1/3 cup pepperoni, sliced into thin strips"
+        ],
+        "steps": [
+          "Preheat oven to 415\u00b0F on convection Bake with an empty cast-iron skillet inside.",
+          "Cook and crumble the sausage. Lightly flour a board; gently stretch dough by hand to fit the skillet.",
+          "Use oven mitts to move the hot skillet to the stovetop. Add oil and swirl to coat. Carefully lay in the dough.",
+          "Start the crust on the stovetop over gentle heat while you assemble. Spread a thin layer of sauce, then sprinkle on most of the cheese.",
+          "Scatter the sausage and pepperoni over the cheese. Finish with a little more cheese.",
+          "Transfer to the oven and bake about 12 minutes, until the crust is crisp and the cheese is melted and browned. Lift onto a board, slice and enjoy."
+        ],
+        "footnote": "Ingredient amounts are approximate; adjust to taste."
+      },
+      {
+        "id": "sausage-pepperoncini",
+        "title": "Sausage, Pepperoncini & Red Onion",
+        "accent": "spruce",
+        "stats": [
+          "1 Pizza",
+          "415\u00b0F",
+          "Super Convection",
+          "11 Min"
+        ],
+        "ingredients": [
+          "8 oz prepared pizza dough",
+          "Flour, for dusting",
+          "1\u20132 tsp Graza Sizzle extra virgin olive oil",
+          "1/4 cup Rao\u2019s Homemade Marinara",
+          "1 cup shredded cheese blend",
+          "1/2 cup cooked, crumbled Italian sausage",
+          "1/4\u20131/3 cup Mezzetta Sliced Golden Greek Peperoncini, drained",
+          "1/4 cup diced red onion"
+        ],
+        "steps": [
+          "Preheat oven to 415\u00b0F on convection Bake with an empty cast-iron skillet inside.",
+          "Cook and crumble the sausage. Lightly flour a board; gently stretch dough by hand to fit the skillet.",
+          "Use oven mitts to move the hot skillet to the stovetop. Add oil and swirl to coat. Carefully lay in the dough.",
+          "Start the crust on the stovetop over gentle heat while you assemble. Spread a thin layer of sauce, then sprinkle on most of the cheese.",
+          "Scatter the sausage, chopped pepperoncini and red onion over the cheese. Finish with a little more cheese.",
+          "Transfer to the oven and bake about 11 minutes, until the crust is crisp and the cheese is melted and browned. Lift onto a board, slice and enjoy."
+        ],
+        "footnote": "Ingredient amounts are approximate; adjust to taste."
+      }
+    ]
+  },
+  "montage": {
+    "title": "Painting Party",
+    "videoSrc": "assets/video/painting-party-2026.mp4",
+    "posterSrc": "assets/video/painting-party-2026-poster.jpg",
+    "downloadFilename": "Family-Portrait-Paint-Off-2026.mp4",
+    "allPhotosZip": "assets/downloads/painting-party-2026-photos.zip",
+    "allPhotosLabel": "Download All Photos (.zip)",
+    "durationLabel": "2:56 \u00b7 1080p HD"
+  },
+  "playlists": [
+    {
+      "id": "holiday-mix",
+      "title": "Holiday Mix",
+      "description": "Seasonal songs from Amparo & Jesse.",
+      "spotifyUrl": "https://open.spotify.com/playlist/3keSdfuAWGVrwxa7tYdYE1",
+      "appleMusicUrl": "",
+      "youtubeMusicUrl": "",
+      "universalUrl": "https://www.tunemymusic.com/transfer/spotify-to-apple-music",
+      "tracks": [
+        {
+          "title": "2000 Miles - 2007 Remaster",
+          "artist": "Pretenders"
+        },
+        {
+          "title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+          "artist": "John Williams"
+        },
+        {
+          "title": "Rockin' Around The Christmas Tree",
+          "artist": "Brenda Lee"
+        },
+        {
+          "title": "Let It Snow! Let It Snow! Let It Snow! - 78rpm Version",
+          "artist": "Frank Sinatra"
+        },
+        {
+          "title": "Frosty The Snowman",
+          "artist": "Ella Fitzgerald"
+        },
+        {
+          "title": "Happy Xmas (War Is Over)",
+          "artist": "John Lennon, Yoko Ono, The Plastic Ono Band, The Harlem Community Choir"
+        },
+        {
+          "title": "Silver Bells",
+          "artist": "Stevie Wonder"
+        },
+        {
+          "title": "Christmas (Baby Please Come Home)",
+          "artist": "Darlene Love"
+        },
+        {
+          "title": "Someday At Christmas",
+          "artist": "Stevie Wonder"
+        },
+        {
+          "title": "You're A Mean One, Mr. Grinch",
+          "artist": "Thurl Ravenscroft"
+        },
+        {
+          "title": "Thank God It's Christmas - 2011 Remaster",
+          "artist": "Queen"
+        },
+        {
+          "title": "Sleigh Ride",
+          "artist": "Ella Fitzgerald"
+        },
+        {
+          "title": "Caroling, Caroling",
+          "artist": "Nat King Cole"
+        },
+        {
+          "title": "Winter Wonderland - Single Version",
+          "artist": "Louis Armstrong, Gordon Jenkins & His Orchestra"
+        },
+        {
+          "title": "Have Yourself A Merry Little Christmas",
+          "artist": "Ella Fitzgerald"
+        },
+        {
+          "title": "Wonderful Christmastime - Remastered 2011 / Edited Version",
+          "artist": "Paul McCartney"
+        },
+        {
+          "title": "The Little Drummer Boy",
+          "artist": "Harry Simeone Chorale"
+        },
+        {
+          "title": "Baby, It's Cold Outside",
+          "artist": "Zooey Deschanel, Leon Redbone"
+        },
+        {
+          "title": "Pennies From Heaven",
+          "artist": "Louis Prima, Sam Butera & The Witnesses"
+        },
+        {
+          "title": "\u00bfD\u00f3nde Est\u00e1 Santa Claus?",
+          "artist": "Augie Rios"
+        },
+        {
+          "title": "Santa Baby",
+          "artist": "Eartha Kitt"
+        },
+        {
+          "title": "Christmas Time Is Here - Vocal",
+          "artist": "Vince Guaraldi Trio"
+        },
+        {
+          "title": "Here Comes Santa Claus (Right Down Santa Claus Lane) - 1947 Version",
+          "artist": "Gene Autry"
+        },
+        {
+          "title": "Dominick the Donkey (The Italian Christmas Donkey)",
+          "artist": "Lou Monte"
+        },
+        {
+          "title": "Gabriel's Message",
+          "artist": "Sting"
+        },
+        {
+          "title": "The Coventry Carol",
+          "artist": "Alison Moyet"
+        },
+        {
+          "title": "2000 Miles",
+          "artist": "KT Tunstall"
+        }
+      ]
+    },
+    {
+      "id": "favorites-2026",
+      "title": "2026 Faves",
+      "description": "Favorite tracks from this year.",
+      "spotifyUrl": "https://open.spotify.com/playlist/6TrN3bqmFLICzL3Wo667Z5",
+      "appleMusicUrl": "",
+      "youtubeMusicUrl": "",
+      "universalUrl": "https://www.tunemymusic.com/transfer/spotify-to-apple-music",
+      "tracks": [
+        {
+          "title": "Stick Season",
+          "artist": "Noah Kahan"
+        },
+        {
+          "title": "Lose Your Soul",
+          "artist": "Dead Man's Bones"
+        },
+        {
+          "title": "Jungle",
+          "artist": "Tash Sultana"
+        },
+        {
+          "title": "Sera",
+          "artist": "Bill Laurance"
+        },
+        {
+          "title": "mangetout",
+          "artist": "Wet Leg"
+        },
+        {
+          "title": "Tezeta (Nostalgia)",
+          "artist": "Mulatu Astatke"
+        },
+        {
+          "title": "Wildfires",
+          "artist": "SAULT"
+        },
+        {
+          "title": "I Am You",
+          "artist": "Nightmares On Wax, Mozez"
+        },
+        {
+          "title": "Help I'm Alive",
+          "artist": "Metric"
+        },
+        {
+          "title": "Not In Surrender",
+          "artist": "Obongjayar"
+        },
+        {
+          "title": "I Love It (feat. Charli XCX)",
+          "artist": "Icona Pop, Charli xcx"
+        },
+        {
+          "title": "Leyndarm\u00e1l",
+          "artist": "\u00c1sgeir"
+        },
+        {
+          "title": "Rafiki - Original Mix",
+          "artist": "Zap Mama"
+        },
+        {
+          "title": "Ai Du - with Ry Cooder",
+          "artist": "Ali Farka Tour\u00e9, Ry Cooder"
+        },
+        {
+          "title": "I Am",
+          "artist": "Robert Glasper"
+        },
+        {
+          "title": "Billions of Eyes",
+          "artist": "Lady Lamb"
+        },
+        {
+          "title": "Doses & Mimosas",
+          "artist": "Cherub"
+        },
+        {
+          "title": "El Desierto",
+          "artist": "Hermanos Guti\u00e9rrez"
+        },
+        {
+          "title": "Deadly Valentine",
+          "artist": "Charlotte Gainsbourg"
+        },
+        {
+          "title": "the fruits",
+          "artist": "Paris Paloma"
+        },
+        {
+          "title": "Astral Plane",
+          "artist": "Valerie June"
+        },
+        {
+          "title": "How it Feels",
+          "artist": "Cold Specks"
+        },
+        {
+          "title": "Vampire Empire",
+          "artist": "Big Thief"
+        },
+        {
+          "title": "Cherry Picking",
+          "artist": "Girlpool"
+        },
+        {
+          "title": "Beach House",
+          "artist": "LEISURE"
+        },
+        {
+          "title": "Back On 74",
+          "artist": "Jungle"
+        },
+        {
+          "title": "Everything Goes",
+          "artist": "Poolside"
+        },
+        {
+          "title": "When the Night Feels My Song",
+          "artist": "Bedouin Soundclash"
+        },
+        {
+          "title": "I Really Need Love",
+          "artist": "The Bees"
+        },
+        {
+          "title": "Just Can't Wait",
+          "artist": "Kokoroko"
+        },
+        {
+          "title": "Drivin' on 9",
+          "artist": "The Breeders"
+        },
+        {
+          "title": "Time to Pretend",
+          "artist": "MGMT"
+        },
+        {
+          "title": "Excelsior Lady",
+          "artist": "The Donkeys"
+        },
+        {
+          "title": "Come Home (feat. Andr\u00e9 3000)",
+          "artist": "Anderson .Paak, Andr\u00e9 3000"
+        },
+        {
+          "title": "Bless the Telephone",
+          "artist": "Labi Siffre"
+        },
+        {
+          "title": "Joanne",
+          "artist": "Lady Gaga"
+        },
+        {
+          "title": "Mother",
+          "artist": "Florence + The Machine"
+        },
+        {
+          "title": "Pink Skies (feat. Watchhouse)",
+          "artist": "Zach Bryan, Watchhouse"
+        },
+        {
+          "title": "Lullaby",
+          "artist": "The Chicks"
+        },
+        {
+          "title": "Anna",
+          "artist": "Pink Martini"
+        },
+        {
+          "title": "Everlasting Light",
+          "artist": "The Black Keys"
+        },
+        {
+          "title": "Put It Off",
+          "artist": "The Tragically Hip"
+        },
+        {
+          "title": "Under The Table",
+          "artist": "Fiona Apple"
+        },
+        {
+          "title": "Outro",
+          "artist": "M83"
+        },
+        {
+          "title": "Down",
+          "artist": "Marian Hill"
+        }
+      ]
+    }
+  ]
+}

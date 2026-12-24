@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Holidays 2026 — Amparo &amp; Jesse</title>
+  <meta name="description" content="Happy Holidays 2026 from Amparo & Jesse." />
+  <meta property="og:title" content="A Very Painted, Well-Fed Holiday — Amparo & Jesse" />
+  <meta property="og:image" content="assets/video/painting-party-2026-poster.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,50..100,400..800;1,9..144,50..100,400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle archival paper grain filter -->
+  <svg class="sr-only" aria-hidden="true">
+    <filter id="paper-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+    </filter>
+  </svg>
+  <div class="paper-texture" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <a href="#top" class="brand">
+        <svg class="brand-star" viewBox="0 0 32 32" width="18" height="18" aria-hidden="true">
+          <path fill="currentColor" d="M16 1l2.8 10.2L29 14l-10.2 2.8L16 27l-2.8-10.2L3 14l10.2-2.8z"/>
+        </svg>
+        <span class="brand-text" id="nav-edition">Christmas 2026 · Amparo &amp; Jesse</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#note">Holiday Note</a>
+        <a href="#pizza">Cast Iron Pizza</a>
+        <a href="#painting-party">Painting Party</a>
+        <a href="#music">Music</a>
+      </nav>
+    </div>
+    <nav class="mobile-jump-bar" aria-label="Quick section jump">
+      <a href="#note">Holiday Note</a>
+      <a href="#pizza">Cast Iron Pizza</a>
+      <a href="#painting-party">Painting Party</a>
+      <a href="#music">Music</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- COMPACT HOLIDAY CARD HEADER -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light" id="hero-kicker">Christmas 2026 · Amparo &amp; Jesse</p>
+          <h1 class="hero-title" id="hero-headline">A Very Painted,<br/>Well-Fed Holiday</h1>
+        </div>
+        <div class="hero-collage" id="hero-collage" aria-label="Painted family portraits">
+          <!-- Static framed collage (no bouncy hovers) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: HOLIDAY NOTE + FAMILY VIDEO AT THE TOP -->
+    <section class="section section-top-card" id="note">
+      <div class="container top-card-grid">
+        <article class="letter-card">
+          <div class="letter-header-row">
+            <h2 class="letter-heading" id="note-title">From Amparo &amp; Jesse</h2>
+            <span class="badge-draft hidden" id="note-placeholder-badge">Placeholder note</span>
+          </div>
+          <div class="letter-prose" id="note-paragraphs"></div>
+          <div class="letter-footer">
+            <p class="letter-signoff" id="note-signoff"></p>
+            <div class="letter-signoff-art" id="letter-signoff-art" aria-label="Painted portraits of Amparo and Jesse"></div>
+          </div>
+        </article>
+
+        <div class="family-video-col" id="family-video-block">
+          <div class="media-box" id="family-video-mount"></div>
+          <div class="media-actions" id="family-video-actions"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: CAST IRON PIZZA -->
+    <section class="section section-pizza" id="pizza">
+      <div class="container">
+        <h2 class="section-title section-title-spaced" id="pizza-name">Jesse’s Famous Cast-Iron Pizza</h2>
+
+        <div class="pizza-spread">
+          <div class="pizza-video-col">
+            <div class="media-box media-box-portrait" id="pizza-video-mount"></div>
+            <div class="media-actions" id="pizza-video-actions"></div>
+          </div>
+
+          <aside class="recipe-card" id="recipe-card">
+            <div class="recipe-tabs" id="recipe-tabs" role="tablist" aria-label="Pizza recipes"></div>
+            <div class="recipe-card-header">
+              <h3 class="recipe-card-title" id="recipe-title">Sausage &amp; Pepperoni</h3>
+              <div class="recipe-stats" id="recipe-stats"></div>
+            </div>
+            <div class="recipe-cols">
+              <div>
+                <h4 class="recipe-subhead">Ingredients</h4>
+                <ul class="ingredient-list" id="recipe-ingredients"></ul>
+              </div>
+              <div>
+                <h4 class="recipe-subhead">Directions</h4>
+                <ol class="steps-list" id="recipe-steps"></ol>
+              </div>
+            </div>
+            <div class="recipe-footer">
+              <p class="recipe-footnote" id="recipe-footnote"></p>
+              <a id="recipe-pdf-download" href="assets/downloads/Jesses-Famous-Cast-Iron-Pizza-Recipes.pdf" download="Jesses-Famous-Cast-Iron-Pizza-Recipes.pdf" class="btn btn-outline btn-sm">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+                Printable Recipe Cards (PDF)
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: PAINTING PARTY (Video + Portraits + Behind the Easels — all in one section) -->
+    <section class="section section-painting-party" id="painting-party">
+      <div class="container">
+        <h2 class="section-title section-title-spaced" id="montage-title">Painting Party</h2>
+
+        <!-- Video Montage -->
+        <div class="montage-stage">
+          <div class="video-frame">
+            <video id="montage-video" controls playsinline preload="metadata" poster="assets/video/painting-party-2026-poster.jpg">
+              <source src="assets/video/painting-party-2026.mp4" type="video/mp4" />
+              Your browser doesn’t support HTML5 video — use the download button below.
+            </video>
+          </div>
+          <div class="montage-toolbar">
+            <a id="montage-download" href="assets/video/painting-party-2026.mp4" download="Family-Portrait-Paint-Off-2026.mp4" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+              Download Video
+            </a>
+            <a id="all-photos-zip" href="assets/downloads/painting-party-2026-photos.zip" download="painting-party-2026-photos.zip" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span id="all-photos-zip-label">Download All Photos (.zip)</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Portrait Grid -->
+        <div class="party-subblock" id="gallery">
+          <div class="subblock-head">
+            <h3 class="subsection-title">Click any canvas to watch it evolve</h3>
+            <div class="gallery-controls" role="group" aria-label="View mode">
+              <button class="toggle-btn active" data-view="finished" id="btn-view-finished">Finished</button>
+              <button class="toggle-btn" data-view="reference" id="btn-view-reference">Prompts</button>
+              <button class="toggle-btn" data-view="split" id="btn-view-split">Side by Side</button>
+            </div>
+          </div>
+
+          <div class="salon-grid" id="salon-grid" data-view="finished"></div>
+        </div>
+
+        <!-- Behind the Easels (Candids) -->
+        <div class="party-subblock">
+          <h3 class="subsection-title subblock-title-only">Behind the Easels</h3>
+          <div class="candids-strip" id="candids-strip"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: MUSIC -->
+    <section class="section section-music" id="music">
+      <div class="container">
+        <h2 class="section-title section-title-spaced">Music</h2>
+        <div class="playlists-grid" id="playlists-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="colophon">
+    <div class="container colophon-inner">
+      <p class="colophon-title">Happy Holidays 2026 · Amparo &amp; Jesse</p>
+      <div class="colophon-links">
+        <a href="assets/downloads/painting-party-2026-photos.zip" download>Download Photos</a>
+        <a href="assets/video/painting-party-2026.mp4" download>Download Montage</a>
+        <a href="#top">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EVOLUTION LIGHTBOX MODAL -->
+  <div class="modal-backdrop hidden" id="portrait-modal" role="dialog" aria-modal="true" aria-labelledby="modal-person-name">
+    <div class="modal-shell">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" id="modal-person-name">Amparo</h3>
+        </div>
+        <div class="modal-header-actions">
+          <button class="btn btn-primary btn-sm" id="modal-play-btn">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            <span>Play</span>
+          </button>
+          <a class="btn btn-outline btn-sm" id="modal-download-current" href="#" download>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            Download
+          </a>
+        </div>
+      </div>
+
+      <div class="modal-stage" id="modal-stage">
+        <figure class="modal-panel modal-ref-panel" id="modal-ref-panel">
+          <div class="modal-img-wrap">
+            <img id="modal-ref-img" src="" alt="" />
+          </div>
+          <figcaption>
+            <span class="cap-tag">Prompt</span>
+            <a id="modal-ref-download" href="#" download class="cap-dl">Download</a>
+          </figcaption>
+        </figure>
+
+        <figure class="modal-panel modal-main-panel">
+          <div class="modal-img-wrap" id="modal-swipe-area">
+            <img id="modal-main-img" src="" alt="" />
+          </div>
+          <figcaption class="modal-main-caption">
+            <div class="caption-artist-row">
+              <img class="caption-avatar hidden" id="modal-artist-avatar" src="" alt="" />
+              <span class="cap-tag" id="modal-stage-label">1 · Amparo</span>
+            </div>
+            <span class="cap-counter" id="modal-stage-counter">1 / 10</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="modal-scrubber" id="modal-scrubber" aria-label="Painting turns"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

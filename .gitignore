@@ -1,0 +1,6 @@
+.venv/
+raw-drive/
+work/
+.DS_Store
+__pycache__/
+*.pyc
