@@ -61,7 +61,7 @@ def main():
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>Merry Christmas 2026 — Jesse &amp; Amparo</title>
+  <title>Merry Christmas 2026 | Jesse &amp; Amparo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,400..600&family=Newsreader:ital,wght@0,400..500;1,400&display=swap" rel="stylesheet" />
@@ -278,7 +278,7 @@ def main():
         <div class="qr-copy">
           <p class="qr-kicker">Scan With Your Phone Camera</p>
           <h2>Open Your Holiday Gift</h2>
-          <p>Point your camera at the code — or type the link below into any browser. Permanent family page, never expires.</p>
+          <p>Point your camera at the code, or type the link below into any browser. Permanent family page, never expires.</p>
           <div class="qr-url">{display_url}</div>
         </div>
         <div class="qr-box">{qr_svg}</div>

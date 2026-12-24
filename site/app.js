@@ -286,7 +286,7 @@
           const q = encodeURIComponent(`${t.title} ${t.artist}`);
           return `
             <li class="track-row">
-              <span class="track-text"><strong>${escapeHtml(t.title)}</strong> <span class="track-artist">— ${escapeHtml(t.artist)}</span></span>
+              <span class="track-text"><strong>${escapeHtml(t.title)}</strong> <span class="track-artist">by ${escapeHtml(t.artist)}</span></span>
               <span class="track-links">
                 <a href="https://music.apple.com/us/search?term=${q}" target="_blank" rel="noopener">Apple</a>
                 <a href="https://music.youtube.com/search?q=${q}" target="_blank" rel="noopener">YT</a>

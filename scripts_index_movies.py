@@ -14,7 +14,7 @@ with open("work/movies/all_videos.json") as f:
 os.makedirs("site/assets/movies", exist_ok=True)
 for src, dst in [
     ("work/movies/xmas89_2.jpg", "site/assets/movies/christmas-1989-poster.jpg"),
-    ("work/movies/camp91_4.jpg", "site/assets/movies/camping-1991-poster.jpg"),
+    ("work/movies/camp91_2_1.jpg", "site/assets/movies/camping-1991-2-poster.jpg"),
 ]:
     if os.path.exists(src):
         with Image.open(src) as im:
@@ -49,7 +49,8 @@ def clean_title(filename):
     ]
     for old, new in fixes:
         base = base.replace(old, new)
-    base = re.sub(r"\s*-\s*", " — ", base)
+    # No em-dashes or en-dashes; just clean natural titles
+    base = re.sub(r"\s*[-–—]+\s*", " ", base)
     base = re.sub(r"\s+", " ", base).strip()
     if base == "MVI 6388":
         base = "Home Movie Clip (MVI 6388)"
@@ -77,9 +78,11 @@ def categorize(name, folder):
 def infer_description(title, orig_name, folder, year, mb):
     low = orig_name.lower()
     if orig_name == "Christmas-1989.mp4":
-        return "Christmas 1989 at home — organ music by the glowing tree, boxes of lights, and holiday moments caught on tape."
+        return "Christmas 1989 at home with organ music by the glowing tree, boxes of holiday lights, and living room memories on tape."
+    if orig_name == "Camping - 1991-2.mp4":
+        return "1991 summer camping by the trailer, picnic table critter boxes, and running around the sunny campground field."
     if orig_name == "Camping - 1991.mp4":
-        return "The longest tape from the 1991 summer camping trip — road-trip scenes in the van, campsite hangouts, and outdoor memories."
+        return "The longest tape from the 1991 summer camping trip with van road trip scenes and campsite hangouts."
     if "hanginglights" in low:
         return "Putting up the holiday lights for Christmas 1989."
     if "kidsdancing" in low:
@@ -87,7 +90,7 @@ def infer_description(title, orig_name, folder, year, mb):
     if "dustin'sconcert" in low:
         return "Dustin performing at his 1989 holiday school concert."
     if "christmas-1989-5-morning" in low:
-        return "Christmas morning 1989 — presents, pajamas, and holiday chaos."
+        return "Christmas morning 1989 with presents, pajamas, and holiday excitement."
     if "christmas 1991" in low:
         return "Family Christmas celebration from 1991."
     if "christmas 1995" in low:
@@ -220,22 +223,22 @@ featured = [
         "title": "Christmas 1989",
         "year": "1989",
         "duration": "3:15",
-        "description": "Christmas 1989 at home — organ music by the glowing tree, boxes of holiday lights, and classic living-room memories caught on VHS.",
+        "description": "Christmas 1989 at home with organ music by the glowing tree, boxes of holiday lights, and living room memories on tape.",
         "streamUrl": "assets/movies/christmas-1989.mp4",
         "downloadUrl": "assets/movies/christmas-1989.mp4",
         "downloadFilename": "Christmas-1989.mp4",
         "posterUrl": "assets/movies/christmas-1989-poster.jpg",
     },
     {
-        "id": "1gNPPKKKtq_aVRfRfiVGH_7zXRRz-o_BX",
-        "title": "Camping — 1991",
+        "id": "1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4",
+        "title": "Camping 1991 (Part 2)",
         "year": "1991",
-        "duration": "7:33",
-        "description": "The longest tape from the 1991 summer camping trip — van road-trip laughs, campsite scenes, and family adventures outdoors.",
-        "streamUrl": "assets/movies/camping-1991.mp4",
-        "downloadUrl": "assets/movies/camping-1991.mp4",
-        "downloadFilename": "Camping-1991.mp4",
-        "posterUrl": "assets/movies/camping-1991-poster.jpg",
+        "duration": "3:26",
+        "description": "1991 summer camping by the trailer, picnic table critter boxes, and running around the sunny campground field.",
+        "streamUrl": "assets/movies/camping-1991-2.mp4",
+        "downloadUrl": "assets/movies/camping-1991-2.mp4",
+        "downloadFilename": "Camping-1991-2.mp4",
+        "posterUrl": "assets/movies/camping-1991-2-poster.jpg",
     },
 ]
 
@@ -253,8 +256,8 @@ for v in sorted(raw, key=lambda x: (categorize(x["name"], x.get("folder", "")), 
     local_poster = ""
     if fid == "13BfhJ7OSCAnfLmpxwWHeAAZS29qFIMfc":
         local_poster = "assets/movies/christmas-1989-poster.jpg"
-    elif fid == "1gNPPKKKtq_aVRfRfiVGH_7zXRRz-o_BX":
-        local_poster = "assets/movies/camping-1991-poster.jpg"
+    elif fid == "1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4":
+        local_poster = "assets/movies/camping-1991-2-poster.jpg"
 
     catalog.append({
         "id": fid,

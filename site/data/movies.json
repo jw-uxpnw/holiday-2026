@@ -8,22 +8,22 @@
       "title": "Christmas 1989",
       "year": "1989",
       "duration": "3:15",
-      "description": "Christmas 1989 at home \u2014 organ music by the glowing tree, boxes of holiday lights, and classic living-room memories caught on VHS.",
+      "description": "Christmas 1989 at home with organ music by the glowing tree, boxes of holiday lights, and living room memories on tape.",
       "streamUrl": "assets/movies/christmas-1989.mp4",
       "downloadUrl": "assets/movies/christmas-1989.mp4",
       "downloadFilename": "Christmas-1989.mp4",
       "posterUrl": "assets/movies/christmas-1989-poster.jpg"
     },
     {
-      "id": "1gNPPKKKtq_aVRfRfiVGH_7zXRRz-o_BX",
-      "title": "Camping \u2014 1991",
+      "id": "1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4",
+      "title": "Camping 1991 (Part 2)",
       "year": "1991",
-      "duration": "7:33",
-      "description": "The longest tape from the 1991 summer camping trip \u2014 van road-trip laughs, campsite scenes, and family adventures outdoors.",
-      "streamUrl": "assets/movies/camping-1991.mp4",
-      "downloadUrl": "assets/movies/camping-1991.mp4",
-      "downloadFilename": "Camping-1991.mp4",
-      "posterUrl": "assets/movies/camping-1991-poster.jpg"
+      "duration": "3:26",
+      "description": "1991 summer camping by the trailer, picnic table critter boxes, and running around the sunny campground field.",
+      "streamUrl": "assets/movies/camping-1991-2.mp4",
+      "downloadUrl": "assets/movies/camping-1991-2.mp4",
+      "downloadFilename": "Camping-1991-2.mp4",
+      "posterUrl": "assets/movies/camping-1991-2-poster.jpg"
     }
   ],
   "categories": [
@@ -37,14 +37,14 @@
   "videos": [
     {
       "id": "1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4",
-      "title": "Camping \u2014 1991 \u2014 2",
+      "title": "Camping 1991 2",
       "origName": "Camping - 1991-2.mp4",
       "folder": "Main",
       "category": "Camping & Packwood",
       "year": "1991",
       "sizeMb": 39.7,
-      "description": "More footage from the 1991 family camping trip.",
-      "poster": "",
+      "description": "1991 summer camping by the trailer, picnic table critter boxes, and running around the sunny campground field.",
+      "poster": "assets/movies/camping-1991-2-poster.jpg",
       "driveThumb": "https://drive.google.com/thumbnail?id=1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4&sz=w640",
       "previewUrl": "https://drive.google.com/file/d/1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4/preview",
       "viewUrl": "https://drive.google.com/file/d/1NPULLWiWKK8WhGZyn_nvMV-qtkpoxrh4/view",
@@ -52,7 +52,7 @@
     },
     {
       "id": "1juQtvYtFDYVYeGkCd89VDs3ahGvs0leJ",
-      "title": "Camping \u2014 1991 \u2014 3",
+      "title": "Camping 1991 3",
       "origName": "Camping - 1991-3.mp4",
       "folder": "Main",
       "category": "Camping & Packwood",
@@ -67,14 +67,14 @@
     },
     {
       "id": "1gNPPKKKtq_aVRfRfiVGH_7zXRRz-o_BX",
-      "title": "Camping \u2014 1991",
+      "title": "Camping 1991",
       "origName": "Camping - 1991.mp4",
       "folder": "Main",
       "category": "Camping & Packwood",
       "year": "1991",
       "sizeMb": 87.2,
-      "description": "The longest tape from the 1991 summer camping trip \u2014 road-trip scenes in the van, campsite hangouts, and outdoor memories.",
-      "poster": "assets/movies/camping-1991-poster.jpg",
+      "description": "The longest tape from the 1991 summer camping trip with van road trip scenes and campsite hangouts.",
+      "poster": "",
       "driveThumb": "https://drive.google.com/thumbnail?id=1gNPPKKKtq_aVRfRfiVGH_7zXRRz-o_BX&sz=w640",
       "previewUrl": "https://drive.google.com/file/d/1gNPPKKKtq_aVRfRfiVGH_7zXRRz-o_BX/preview",
       "viewUrl": "https://drive.google.com/file/d/1gNPPKKKtq_aVRfRfiVGH_7zXRRz-o_BX/view",
@@ -82,7 +82,7 @@
     },
     {
       "id": "1mF6-s-eivTHgjnrg5Kc6ePcWHi9N7FCO",
-      "title": "Camping 1993 \u2014 Group Dance",
+      "title": "Camping 1993 Group Dance",
       "origName": "Camping 1993- Group Dance.mp4",
       "folder": "Main",
       "category": "Camping & Packwood",
@@ -97,7 +97,7 @@
     },
     {
       "id": "1Rdlm4WTyqUDzgUkAEou3hLOJvOcDwJ5C",
-      "title": "Camping 1993 \u2014 2 \u2014 Lake Ronan",
+      "title": "Camping 1993 2 Lake Ronan",
       "origName": "Camping 1993-2-Lake Ronan.mp4",
       "folder": "Main",
       "category": "Camping & Packwood",
@@ -112,7 +112,7 @@
     },
     {
       "id": "1SkhOgKqGS8vJ2v0WGt6Ypp8mHwupQkMc",
-      "title": "Camping 1993 \u2014 3 Lake Ronan",
+      "title": "Camping 1993 3 Lake Ronan",
       "origName": "Camping 1993-3 Lake Ronan.mp4",
       "folder": "Main",
       "category": "Camping & Packwood",
@@ -127,7 +127,7 @@
     },
     {
       "id": "1M1rMEx_NCjWdcQ8DRAKyAuIm7dboHEBS",
-      "title": "Camping 1993 \u2014 4 Lake Ronan",
+      "title": "Camping 1993 4 Lake Ronan",
       "origName": "Camping 1993-4 Lake Ronan.mp4",
       "folder": "Main",
       "category": "Camping & Packwood",
@@ -142,7 +142,7 @@
     },
     {
       "id": "1TCm79Luia-KtOZiqIU8Y6Jnq6AW0LncB",
-      "title": "Camping 1993 \u2014 5 Dustin Dancing",
+      "title": "Camping 1993 5 Dustin Dancing",
       "origName": "Camping 1993-5 Dustin Danceing.mp4",
       "folder": "Main",
       "category": "Camping & Packwood",
@@ -157,7 +157,7 @@
     },
     {
       "id": "1qVJFEh764DhAxg5DLuCsG2WBaQtiA1o9",
-      "title": "Camping 1993 \u2014 6 Sing a Rainbow",
+      "title": "Camping 1993 6 Sing a Rainbow",
       "origName": "Camping 1993-6 Sing a Rainbow.mp4",
       "folder": "Main",
       "category": "Camping & Packwood",
@@ -202,7 +202,7 @@
     },
     {
       "id": "1YOSa4Z1yNCbn1lpXMc0W3Pf7wvOay1Ov",
-      "title": "Early Burtwicksons \u2014 Steptoe Butte",
+      "title": "Early Burtwicksons Steptoe Butte",
       "origName": "Early Burtwicksons-Steptoe Butte.mp4",
       "folder": "Main",
       "category": "Camping & Packwood",
@@ -217,7 +217,7 @@
     },
     {
       "id": "14wg7ksvFRJtNnB0B0VW7-NDM0G09iTPg",
-      "title": "Packwood 1990 \u2014 1 \u2014 Huckleberry Picking",
+      "title": "Packwood 1990 1 Huckleberry Picking",
       "origName": "Packwood 1990 -1 - HuckleberryPicking.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -232,7 +232,7 @@
     },
     {
       "id": "1eVdqzlcV5I5hFZCYlx55FDRM7h5PJvNo",
-      "title": "Packwood 1990 \u2014 2 \u2014 Singing in Van",
+      "title": "Packwood 1990 2 Singing in Van",
       "origName": "Packwood 1990 -2-Singing in Van.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -247,7 +247,7 @@
     },
     {
       "id": "15sb2dunllxw7IvaiuNzLoTYUDeYhnPjG",
-      "title": "Packwood 1990 \u2014 3 Girls in Hot Tube and Cabin Tour",
+      "title": "Packwood 1990 3 Girls in Hot Tube and Cabin Tour",
       "origName": "Packwood 1990 -3 Girls in Hottube and Cabin Tour.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -262,7 +262,7 @@
     },
     {
       "id": "18kayVwyLrB542vTkD2q8UUHAwrQzDy6_",
-      "title": "Packwood 1990 \u2014 4",
+      "title": "Packwood 1990 4",
       "origName": "Packwood 1990 -4.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -277,7 +277,7 @@
     },
     {
       "id": "1jdF8AqwT0parSowhLlgHNR-Hj_lF3Ar7",
-      "title": "Packwood 1990 \u2014 5",
+      "title": "Packwood 1990 5",
       "origName": "Packwood 1990 -5.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -292,7 +292,7 @@
     },
     {
       "id": "1QRZ0DkmbkWl8bD1WxLnxIY14-qmcU2uj",
-      "title": "Packwood 1990 \u2014 6",
+      "title": "Packwood 1990 6",
       "origName": "Packwood 1990 -6.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -307,7 +307,7 @@
     },
     {
       "id": "1rZZ7IOhkhqhZ7JkNVuNIMeHOMVEEYjyv",
-      "title": "Packwood 1990 \u2014 7",
+      "title": "Packwood 1990 7",
       "origName": "Packwood 1990 -7.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -322,7 +322,7 @@
     },
     {
       "id": "1mIMK9AqiUxhpavObmyg0V6GplCjMH22M",
-      "title": "Packwood 1990 \u2014 10",
+      "title": "Packwood 1990 10",
       "origName": "Packwood 1990-10.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -337,7 +337,7 @@
     },
     {
       "id": "1-r_CIQixsAPHDodgP9Z9X2pN2sRh5ph4",
-      "title": "Packwood 1990 \u2014 11",
+      "title": "Packwood 1990 11",
       "origName": "Packwood 1990-11.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -352,7 +352,7 @@
     },
     {
       "id": "16NBJFeG18AVAz0e2AzclbI3pq4J3BouH",
-      "title": "Packwood 1990 \u2014 12",
+      "title": "Packwood 1990 12",
       "origName": "Packwood 1990-12.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -367,7 +367,7 @@
     },
     {
       "id": "1nkhqjb7lYy6iNzJA7hBcUxLdIP5-Gs0u",
-      "title": "Packwood 1990 \u2014 8",
+      "title": "Packwood 1990 8",
       "origName": "Packwood 1990-8.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -382,7 +382,7 @@
     },
     {
       "id": "1MR14piiw7Xz51Tv3rWiz7VQeRb2pyO-6",
-      "title": "Packwood 1990 \u2014 9 Elk Droppings",
+      "title": "Packwood 1990 9 Elk Droppings",
       "origName": "Packwood 1990-9 Elk Droppings.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -442,7 +442,7 @@
     },
     {
       "id": "1z2nbvdFleWs_wMYzEyr3Ic7TUd9ORzPy",
-      "title": "Packwood 1991 \u2014 Dustin and Sean in Hot Tub",
+      "title": "Packwood 1991 Dustin and Sean in Hot Tub",
       "origName": "Packwood 1991-Dustin and Sean in hottub.mp4",
       "folder": "Packwood",
       "category": "Camping & Packwood",
@@ -502,7 +502,7 @@
     },
     {
       "id": "1IPsJMX1K77IqCscTkcXSNL-3521tYEQo",
-      "title": "Summer \u2014 1991 \u2014 Deep Lake",
+      "title": "Summer 1991 Deep Lake",
       "origName": "Summer - 1991 - Deep Lake.mp4",
       "folder": "Main",
       "category": "Camping & Packwood",
@@ -517,7 +517,7 @@
     },
     {
       "id": "1uKoPFehbWgA1ky-BdlmWMul5cSFV8u16",
-      "title": "Edmonton \u2014 2 \u2014 Swimming",
+      "title": "Edmonton 2 Swimming",
       "origName": "Edmonton-2-Swiming.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -532,7 +532,7 @@
     },
     {
       "id": "1_vD1HxdhHP76YsOaqBo_83_8ogIJid1n",
-      "title": "Edmonton \u2014 3 \u2014 WaterPark",
+      "title": "Edmonton 3 WaterPark",
       "origName": "Edmonton-3-WaterPark.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -547,7 +547,7 @@
     },
     {
       "id": "1J39RBlC2zvVJNrV0vd-ckMWkCH8R_aLQ",
-      "title": "Edmonton \u2014 4 \u2014 Hotel Fun",
+      "title": "Edmonton 4 Hotel Fun",
       "origName": "Edmonton-4-Hotel Fun.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -562,7 +562,7 @@
     },
     {
       "id": "1CfIkk5vDcIUr4tUEsuZ7btkKrXG_tvY-",
-      "title": "Edmonton \u2014 5 \u2014 Hotel Lobby",
+      "title": "Edmonton 5 Hotel Lobby",
       "origName": "Edmonton-5-HotelLoby.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -577,7 +577,7 @@
     },
     {
       "id": "1UxbVIDT_obY17oDuJd0WZ9Pr_lQujs7o",
-      "title": "Edmonton \u2014 6 \u2014 Rest Stop",
+      "title": "Edmonton 6 Rest Stop",
       "origName": "Edmonton-6-Rest Stop.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -592,7 +592,7 @@
     },
     {
       "id": "1t9x0zlZZwqjYzqs2ixCmG-e4z-_YjfDc",
-      "title": "Edmonton \u2014 7 \u2014 Fairmont",
+      "title": "Edmonton 7 Fairmont",
       "origName": "Edmonton-7-Fairmont.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -622,7 +622,7 @@
     },
     {
       "id": "1vCnyWQlLzc6LgHJN2qHA60CQai2X1rFw",
-      "title": "Fairmont \u2014 1 \u2014 Swimming",
+      "title": "Fairmont 1 Swimming",
       "origName": "Fairmont-1-swiming.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -637,7 +637,7 @@
     },
     {
       "id": "1-7bjpXCsug5tQ2lrb4BDslkfJQAgdD0e",
-      "title": "Fairmont \u2014 10 \u2014 Jasper",
+      "title": "Fairmont 10 Jasper",
       "origName": "Fairmont-10-Jasper.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -652,7 +652,7 @@
     },
     {
       "id": "1CPg5ao6Cj6eNOYehwn4X9ghwYOg0ELId",
-      "title": "Fairmont \u2014 11 \u2014 Jasper \u2014 Elk",
+      "title": "Fairmont 11 Jasper Elk",
       "origName": "Fairmont-11-Jasper-Elk.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -667,7 +667,7 @@
     },
     {
       "id": "15DpR8u5_RZ6h7bMDhbNQBLiFKBVNIt1D",
-      "title": "Fairmont \u2014 12 \u2014 Jasper",
+      "title": "Fairmont 12 Jasper",
       "origName": "Fairmont-12-Jasper.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -682,7 +682,7 @@
     },
     {
       "id": "1pn4kDeyzWXnouuqaNmpSflWWQokz-XUf",
-      "title": "Fairmont \u2014 13 \u2014 Jasper",
+      "title": "Fairmont 13 Jasper",
       "origName": "Fairmont-13-Jasper.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -697,7 +697,7 @@
     },
     {
       "id": "1IfmyeF4k8c_Tq16bJp24lb51sTrYqisX",
-      "title": "Fairmont \u2014 14 \u2014 Jasper",
+      "title": "Fairmont 14 Jasper",
       "origName": "Fairmont-14-Jasper.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -712,7 +712,7 @@
     },
     {
       "id": "14WY60XbGB42jqRn0ja7DnMdLAYx4DxI3",
-      "title": "Fairmont \u2014 15 \u2014 Jasper",
+      "title": "Fairmont 15 Jasper",
       "origName": "Fairmont-15-Jasper.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -727,7 +727,7 @@
     },
     {
       "id": "1s2pQyXDD5MEVMRXDpamRRp8hV2sDhEBQ",
-      "title": "Fairmont \u2014 16 \u2014 Jasper",
+      "title": "Fairmont 16 Jasper",
       "origName": "Fairmont-16-Jasper.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -742,7 +742,7 @@
     },
     {
       "id": "1WHF40iiladp5eLo8Z2IcZt4OFFXVcDVr",
-      "title": "Fairmont \u2014 17 \u2014 Jasper",
+      "title": "Fairmont 17 Jasper",
       "origName": "Fairmont-17-Jasper.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -757,7 +757,7 @@
     },
     {
       "id": "1M9ZPbmP4UWcHDW8hc3b-NCiKgcU7DKa8",
-      "title": "Fairmont \u2014 18 \u2014 Jasper",
+      "title": "Fairmont 18 Jasper",
       "origName": "Fairmont-18-Jasper.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -772,7 +772,7 @@
     },
     {
       "id": "1VJKcpbXZb6tlLWl36AB1ca7MCMXbxKw6",
-      "title": "Fairmont \u2014 19 \u2014 Jasper",
+      "title": "Fairmont 19 Jasper",
       "origName": "Fairmont-19-Jasper.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -787,7 +787,7 @@
     },
     {
       "id": "1pkwu2btokvaJ0Nud4CaA1DYjm8zOvQH5",
-      "title": "Fairmont \u2014 2 \u2014 Swimming",
+      "title": "Fairmont 2 Swimming",
       "origName": "Fairmont-2-swiming.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -802,7 +802,7 @@
     },
     {
       "id": "1FrZGOGo3kmY72-qn6mtOs5J6_8deWH99",
-      "title": "Fairmont \u2014 20 \u2014 Jasper",
+      "title": "Fairmont 20 Jasper",
       "origName": "Fairmont-20-Jasper.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -817,7 +817,7 @@
     },
     {
       "id": "1B7sTBB5sq_vnezfIpVihFUjxewPP5XoS",
-      "title": "Fairmont \u2014 21 \u2014 Edmonton",
+      "title": "Fairmont 21 Edmonton",
       "origName": "Fairmont-21-Edmonton.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -832,7 +832,7 @@
     },
     {
       "id": "1WUFbMHyirnlftp5YlCR87mD7i0ypq3cS",
-      "title": "Fairmont \u2014 21 \u2014 Jasper",
+      "title": "Fairmont 21 Jasper",
       "origName": "Fairmont-21-Jasper.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -847,7 +847,7 @@
     },
     {
       "id": "1i5fpKSXtMLsY_OB0_rn8svAqxT95CF0-",
-      "title": "Fairmont \u2014 22 \u2014 Edmonton",
+      "title": "Fairmont 22 Edmonton",
       "origName": "Fairmont-22-Edmonton.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -862,7 +862,7 @@
     },
     {
       "id": "1fdK6kwrOOMdBWl70tvykchmfa2YKd0NI",
-      "title": "Fairmont \u2014 23 \u2014 Edmonton",
+      "title": "Fairmont 23 Edmonton",
       "origName": "Fairmont-23-Edmonton.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -877,7 +877,7 @@
     },
     {
       "id": "1sEzmZAbcogDkg_ZA5bWCA_bBscfwJSTO",
-      "title": "Fairmont \u2014 24 \u2014 Edmonton",
+      "title": "Fairmont 24 Edmonton",
       "origName": "Fairmont-24-Edmonton.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -892,7 +892,7 @@
     },
     {
       "id": "1G8-yOuH4rO0roYTms1342J5i-BMRhH9K",
-      "title": "Fairmont \u2014 3",
+      "title": "Fairmont 3",
       "origName": "Fairmont-3.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -907,7 +907,7 @@
     },
     {
       "id": "100jbGbQgRxpw3hAzGRdDEw8T0NCRbLbb",
-      "title": "Fairmont \u2014 4",
+      "title": "Fairmont 4",
       "origName": "Fairmont-4.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -922,7 +922,7 @@
     },
     {
       "id": "17XIk_ZzjYp9u0YIu-mqrEAcMqiHHzlMC",
-      "title": "Fairmont \u2014 5",
+      "title": "Fairmont 5",
       "origName": "Fairmont-5.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -937,7 +937,7 @@
     },
     {
       "id": "14M2uBtEu-5E9q3j1wdEjUyD6x4BdGAZD",
-      "title": "Fairmont \u2014 6",
+      "title": "Fairmont 6",
       "origName": "Fairmont-6.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -952,7 +952,7 @@
     },
     {
       "id": "1K06rBADrW-pCLBWGOycVsTpyTiAY-ktu",
-      "title": "Fairmont \u2014 7",
+      "title": "Fairmont 7",
       "origName": "Fairmont-7.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -967,7 +967,7 @@
     },
     {
       "id": "1orzKEtLIREB4_XrOnyTyBD9RKXqXR3YA",
-      "title": "Fairmont \u2014 8",
+      "title": "Fairmont 8",
       "origName": "Fairmont-8.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -982,7 +982,7 @@
     },
     {
       "id": "11NgGqTnNCjhpZUzgHtixDkJQEY9JOeAK",
-      "title": "Fairmont \u2014 9",
+      "title": "Fairmont 9",
       "origName": "Fairmont-9.mp4",
       "folder": "Main",
       "category": "Canada Road Trip",
@@ -997,7 +997,7 @@
     },
     {
       "id": "1qRcW_5QjuPywKhT0x_vAAAYhEeMf-KOU",
-      "title": "Bob and Alice 50th Anniversary \u2014 2",
+      "title": "Bob and Alice 50th Anniversary 2",
       "origName": "Bob and Alice 50th Aniversary-2.mp4",
       "folder": "Main",
       "category": "Family & Milestones",
@@ -1012,7 +1012,7 @@
     },
     {
       "id": "1AFKORS77sNHZ5yLiGXrdSQbEpE2IcdIo",
-      "title": "Bob and Alice 50th Anniversary \u2014 3",
+      "title": "Bob and Alice 50th Anniversary 3",
       "origName": "Bob and Alice 50th Aniversary-3.mp4",
       "folder": "Main",
       "category": "Family & Milestones",
@@ -1057,7 +1057,7 @@
     },
     {
       "id": "1EjkXhqiSaAUQYJiPwtCFasH_oPrDGYHY",
-      "title": "Dick and Debbies 1990 \u2014 Jolene",
+      "title": "Dick and Debbies 1990 Jolene",
       "origName": "Dick and Debbies 1990 - Jolene.mp4",
       "folder": "Main",
       "category": "Family & Milestones",
@@ -1087,7 +1087,7 @@
     },
     {
       "id": "1cpJm_K7MOwdqLq7HMnGFFGwSPaqED4E5",
-      "title": "Grandma & Grandpa 50th Anniversary \u2014 Family Pictures",
+      "title": "Grandma & Grandpa 50th Anniversary Family Pictures",
       "origName": "Grandma & Grandpa 50th Anniversary - Family Pictures.mp4",
       "folder": "Main",
       "category": "Family & Milestones",
@@ -1102,7 +1102,7 @@
     },
     {
       "id": "1fk2rxgV1j-tDjIIPkBnXnjYZw3GT2gft",
-      "title": "Grandma & Grandpa 50th Anniversary \u2014 Letters",
+      "title": "Grandma & Grandpa 50th Anniversary Letters",
       "origName": "Grandma & Grandpa 50th Anniversary - Letters.mp4",
       "folder": "Main",
       "category": "Family & Milestones",
@@ -1252,7 +1252,7 @@
     },
     {
       "id": "13MvUe-EXXVvTHT0SYlXa57wzEsFqf4mM",
-      "title": "Christmas 1995 \u2014 2",
+      "title": "Christmas 1995 2",
       "origName": "Christmas 1995-2.mp4",
       "folder": "Main",
       "category": "Holidays & Winter",
@@ -1282,7 +1282,7 @@
     },
     {
       "id": "1aQcmEOVuViqVTOG2zSsOpxs0F9y7ZE27",
-      "title": "Christmas \u2014 1989 \u2014 3 \u2014 Kids Dancing",
+      "title": "Christmas 1989 3 Kids Dancing",
       "origName": "Christmas-1989-3-KidsDancing.mp4",
       "folder": "Main",
       "category": "Holidays & Winter",
@@ -1297,7 +1297,7 @@
     },
     {
       "id": "12vM-x-uXIs2cuQ0BHYwcEEZ80kYNB3ge",
-      "title": "Christmas \u2014 1989 \u2014 4 \u2014 Dustin\u2019s Concert",
+      "title": "Christmas 1989 4 Dustin\u2019s Concert",
       "origName": "Christmas-1989-4-Dustin'sConcert.mp4",
       "folder": "Main",
       "category": "Holidays & Winter",
@@ -1312,13 +1312,13 @@
     },
     {
       "id": "1FAOkbeQMABJTEz0FjaTVS8RztZuusy0P",
-      "title": "Christmas \u2014 1989 \u2014 5 \u2014 Morning",
+      "title": "Christmas 1989 5 Morning",
       "origName": "Christmas-1989-5-Morning.mp4",
       "folder": "Main",
       "category": "Holidays & Winter",
       "year": "1989",
       "sizeMb": 48.2,
-      "description": "Christmas morning 1989 \u2014 presents, pajamas, and holiday chaos.",
+      "description": "Christmas morning 1989 with presents, pajamas, and holiday excitement.",
       "poster": "",
       "driveThumb": "https://drive.google.com/thumbnail?id=1FAOkbeQMABJTEz0FjaTVS8RztZuusy0P&sz=w640",
       "previewUrl": "https://drive.google.com/file/d/1FAOkbeQMABJTEz0FjaTVS8RztZuusy0P/preview",
@@ -1327,7 +1327,7 @@
     },
     {
       "id": "1CTPjfLiRYcgmAg6klK7fIhn6rhk72Mp_",
-      "title": "Christmas \u2014 1989 \u2014 Hanging Lights",
+      "title": "Christmas 1989 Hanging Lights",
       "origName": "Christmas-1989-HangingLights.mp4",
       "folder": "Main",
       "category": "Holidays & Winter",
@@ -1342,13 +1342,13 @@
     },
     {
       "id": "13BfhJ7OSCAnfLmpxwWHeAAZS29qFIMfc",
-      "title": "Christmas \u2014 1989",
+      "title": "Christmas 1989",
       "origName": "Christmas-1989.mp4",
       "folder": "Main",
       "category": "Holidays & Winter",
       "year": "1989",
       "sizeMb": 37.5,
-      "description": "Christmas 1989 at home \u2014 organ music by the glowing tree, boxes of lights, and holiday moments caught on tape.",
+      "description": "Christmas 1989 at home with organ music by the glowing tree, boxes of holiday lights, and living room memories on tape.",
       "poster": "assets/movies/christmas-1989-poster.jpg",
       "driveThumb": "https://drive.google.com/thumbnail?id=13BfhJ7OSCAnfLmpxwWHeAAZS29qFIMfc&sz=w640",
       "previewUrl": "https://drive.google.com/file/d/13BfhJ7OSCAnfLmpxwWHeAAZS29qFIMfc/preview",
@@ -1387,7 +1387,7 @@
     },
     {
       "id": "1kWehzHlu0k31-VbWDZPBI6_tRRWmg7s4",
-      "title": "New Years Eve 1995 \u2014 2",
+      "title": "New Years Eve 1995 2",
       "origName": "New Years Eve 1995-2.mp4",
       "folder": "Main",
       "category": "Holidays & Winter",
@@ -1462,7 +1462,7 @@
     },
     {
       "id": "1DBrn_NDGvRJK6C-9AGym323s2fmtOP0b",
-      "title": "1989 \u2014 Dustin Wrestling \u2014 2",
+      "title": "1989 Dustin Wrestling 2",
       "origName": "1989-Dustin Westling-2.mp4",
       "folder": "Main",
       "category": "Kids, Sports & Shows",
@@ -1477,7 +1477,7 @@
     },
     {
       "id": "12AxslWNH8vAyg-O72IufsxZIB99X4Kxg",
-      "title": "1989 \u2014 Dustin Wrestling",
+      "title": "1989 Dustin Wrestling",
       "origName": "1989-Dustin Westling.mp4",
       "folder": "Main",
       "category": "Kids, Sports & Shows",
@@ -1492,7 +1492,7 @@
     },
     {
       "id": "1pjhnwpMukELfrQeWWspjvs6Mgcbhs5zO",
-      "title": "1989 \u2014 Jesse Band Concert",
+      "title": "1989 Jesse Band Concert",
       "origName": "1989-Jesse Band Concert.mp4",
       "folder": "Main",
       "category": "Kids, Sports & Shows",
@@ -1507,7 +1507,7 @@
     },
     {
       "id": "1CJo-S-aNz9-l75j7M4GhZXZnh0RmJ_Bu",
-      "title": "1989 \u2014 Jesse Soccer",
+      "title": "1989 Jesse Soccer",
       "origName": "1989-Jesse Soccer.mp4",
       "folder": "Main",
       "category": "Kids, Sports & Shows",
@@ -1522,7 +1522,7 @@
     },
     {
       "id": "1UWCcdP9hVdkhC6zFZ1-ujTea7_886H7U",
-      "title": "1989 \u2014 Tasha Dance Practice",
+      "title": "1989 Tasha Dance Practice",
       "origName": "1989-Tasha DancePractice.mp4",
       "folder": "Main",
       "category": "Kids, Sports & Shows",
@@ -1582,7 +1582,7 @@
     },
     {
       "id": "1JJgoDVTk08-FfKZPCbaHAf-73ABv-oGt",
-      "title": "Dustin \u2014 Tasha Dance Talent Show (Alt)",
+      "title": "Dustin Tasha Dance Talent Show (Alt)",
       "origName": "Dustin - Tasha Dance Talent Show[1].mp4",
       "folder": "Main",
       "category": "Kids, Sports & Shows",
@@ -1642,7 +1642,7 @@
     },
     {
       "id": "1pzmyAHwDLqI73G0TYxP84zQ9l6f15EBH",
-      "title": "Jesse Soccer Team \u2014 Mission Park",
+      "title": "Jesse Soccer Team Mission Park",
       "origName": "Jesse Soccer Team - Mission Park.mp4",
       "folder": "Main",
       "category": "Kids, Sports & Shows",
@@ -1672,7 +1672,7 @@
     },
     {
       "id": "1HQMubnVURgSuHqkKmODY59kStIGq4oGn",
-      "title": "Kid's Play \u2014 Blown Away Vacation",
+      "title": "Kid's Play Blown Away Vacation",
       "origName": "Kid's Play-BlowAwayVacation.mp4",
       "folder": "Main",
       "category": "Kids, Sports & Shows",
@@ -1687,7 +1687,7 @@
     },
     {
       "id": "126fSOyDj4oDXJb_AymZT8FnoIyBuYBlm",
-      "title": "Kid's Play \u2014 Blown Away Vacation \u2014 2",
+      "title": "Kid's Play Blown Away Vacation 2",
       "origName": "Kid's Play-BlownAwayVacation-2.mp4",
       "folder": "Main",
       "category": "Kids, Sports & Shows",
@@ -1717,7 +1717,7 @@
     },
     {
       "id": "1-waY8Fz0DOFkmHYgoWh-uB6hu54pfJyf",
-      "title": "Tasha \u2014 Jewell Talent Show",
+      "title": "Tasha Jewell Talent Show",
       "origName": "Tasha - Jewell Talent Show.mp4",
       "folder": "Main",
       "category": "Kids, Sports & Shows",
